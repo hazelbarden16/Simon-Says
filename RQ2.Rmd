@@ -8,11 +8,12 @@ RQ2 - Assess the prevalence of health issues in the cohort (adjusting for factor
 
 Reading data into R
 ```{r}
-A <- read.csv("A.csv")
-B <- read.csv("B.csv")
-P <- read.csv("P.csv")
-SE <- read.csv("SouthEast.csv")
-Z <- read.csv("TEAM-DATA.csv")
+library("openxlsx")
+A <- open.xslx("A.xlsx")
+B <- open.xslx("B.xslx")
+P <- open.xslx("P.xslx")
+SE <- open.xslx("SouthEast.xslx")
+Z <- read.csv("Wizards Data.csv")
 ```
 Data cleaning code from git hub repo
 ```{r}
@@ -39,3 +40,9 @@ prevalence = cases / total,
 prevalence_pct = prevalence * 100
 )
 ```
+
+# FEEDBACK
+# I wasn't able to knit your files as they were saved as CSV which is different to the Moodle specification of xlsx which I had downloaded
+# Therefore I couldn't replicate the data
+# The lecturer said CSV is not what you were supposed to do 
+# Sorry, it looks great though 
