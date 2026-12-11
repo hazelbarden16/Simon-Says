@@ -18,9 +18,21 @@ This question aims to assess whether individuals with ongoing mental health issu
 
 This will use a binomial regression model adjusting for age, gender, smoking status, region and socioeconomic status.
 
+I added code to use our data instead of combined
+
+```{r}
+COMBINED_DATA <- read.csv("Wizards_data.csv")
+```
+
+
 ```{r}
 fit0 <- glm(MH~Belief, data="COMBINED_DATA", family="binomial")
 fit_adj <- glm(MH~Belief+Age+Gender+Smoking+Region+SES5, data="COMBINED_DATA", family="binomial")
 ```
-
-
+Feedback for RQ1
+- Everyone did a test which was good
+- So i tried to use our data for the team data but am getting an error srating that data must be a data frame
+- Data = should not be in inverted commas but family should
+- Does not run as I can an error stating that data should be a data frame
+- Another error says that the object MH is not found, perhaps you should have had the data importing step at the top
+- Sorry I just found the cleaning file so that changes my feedback
